@@ -4,52 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta property="og:title" content="My CV">
-    <meta property="description" content="A file containing previous employment">
+    <meta name="description" content="A file containing previous employment">
     <title>Curriculum Vitae</title>
     <link rel="icon" type="image/png" href="/favicon.png">
 </head>
-<body>
+<body style="border: 2px solid black; padding: 30px; max-width: 700px;
+margin: 20px; " >
+    <hr>
     <h1>Ben</h1>
     
-    <div>
-    <p style="color: green;">junior frontend developer</p>
-    <p>Brusselsesteenweg 999<br>
+    <section>
+    <h2 style="color: green;">Busdriver</h2>
+    <address>Brusselsesteenweg 999<br>
     9000 Gent<br>
-    fake@email.com</p>
-    </div>
+    fake@email.com
+    </address>
+    </section>
 
-    <div>
-    <p style="color: green;">Skills</p>
-    <p>Beginner HTML</p>
-    </div>
+    <section>
+    <h2 style="color: green;">Skills</h2>
+    <p>Good driver</p>
+    </section>
 
-    <div>
-    <p style="color: green;">Education</p>
-    <h2 style="color: lightskyblue;">School, name, location - degree</h2>
-    <p><strong>Homestudy</strong><br>
-    September 2026 - December 2026<br>
-    I didn't really do exciting things since i wasn't in college</p>
-    </div>
+    <section>
+    <h2 style="color: green;">Education</h2>
+    <h3 style="color: lightskyblue;">De lijn drivingschool</h3>
+    <p><strong>September 2026 - December 2026</strong><br>
+    Learn a new hobby and hopefully use it to build sideprojects</p>
+    </section>
 
      
-    <div>
-    <p>Experience</p>
-    <h2 style="color: lightskyblue;">Company name, Location, Job-title</h2>
-    <p><strong>De lijn public bus company</strong><br>
-    June 2025 - Now</p>
+    <section>
+    <h2 style="color: green;">Experience</h2>
+    <h3 style="color: lightskyblue;">De lijn public bus company</h3>
+    <p><strong>June 2025 - Now</strong></p>
     <ul>
         <li>Passed the drivingschool exams</li>
         <li>Learned all the routes</li>
         <li>Became a double length busdriver</li>
     </ul>
 
-<p>Skills: Very good at parking</p>
-</div>
+    <p>Skills: Very good at parking</p>
+    </section>
 
- <div>
-<p style="color: green;">Accross the internet</p>
-<p>facebook: my name</p>
-</div>
+    <section>
+    <h2 style="color: green;">Across the internet</h2>
+    <p>Facebook: <a href="https://www.facebook.com">Ben</a></p>
+    </section>
 
     
 </body>
