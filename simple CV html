@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="My CV">
+    <meta property="description" content="A file containing previous employment">
+    <title>Curriculum Vitae</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+    <h1>Ben</h1>
+    
+    <div>
+    <p style="color: green;">junior frontend developer</p>
+    <p>Brusselsesteenweg 999<br>
+    9000 Gent<br>
+    fake@email.com</p>
+    </div>
+
+    <div>
+    <p style="color: green;">Skills</p>
+    <p>Beginner HTML</p>
+    </div>
+
+    <div>
+    <p style="color: green;">Education</p>
+    <h2 style="color: lightskyblue;">School, name, location - degree</h2>
+    <p><strong>Homestudy</strong><br>
+    September 2026 - December 2026<br>
+    I didn't really do exciting things since i wasn't in college</p>
+    </div>
+
+     
+    <div>
+    <p>Experience</p>
+    <h2 style="color: lightskyblue;">Company name, Location, Job-title</h2>
+    <p><strong>De lijn public bus company</strong><br>
+    June 2025 - Now</p>
+    <ul>
+        <li>Passed the drivingschool exams</li>
+        <li>Learned all the routes</li>
+        <li>Became a double length busdriver</li>
+    </ul>
+
+<p>Skills: Very good at parking</p>
+</div>
+
+ <div>
+<p style="color: green;">Accross the internet</p>
+<p>facebook: my name</p>
+</div>
+
+    
+</body>
+</html>
